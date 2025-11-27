@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calc", "Calc\Calc.csproj", "{8596DD0E-F8FA-4652-A0E0-5E2862BBFF79}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EuclideanAlgorithm", "EuclideanAlgorithm\EuclideanAlgorithm.csproj", "{84635047-4B9C-4772-BA0D-4FB5CB72D393}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EulerFunction", "EulerFunction\EulerFunction.csproj", "{01AD8D28-5CC5-448B-8738-20628716DF7D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InverseElementCalc", "InverseElementCalc\InverseElementCalc.csproj", "{A127E960-470C-4329-A439-8491EFAF3604}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8596DD0E-F8FA-4652-A0E0-5E2862BBFF79}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8596DD0E-F8FA-4652-A0E0-5E2862BBFF79}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8596DD0E-F8FA-4652-A0E0-5E2862BBFF79}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8596DD0E-F8FA-4652-A0E0-5E2862BBFF79}.Release|Any CPU.Build.0 = Release|Any CPU
+		{84635047-4B9C-4772-BA0D-4FB5CB72D393}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84635047-4B9C-4772-BA0D-4FB5CB72D393}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84635047-4B9C-4772-BA0D-4FB5CB72D393}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84635047-4B9C-4772-BA0D-4FB5CB72D393}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01AD8D28-5CC5-448B-8738-20628716DF7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01AD8D28-5CC5-448B-8738-20628716DF7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01AD8D28-5CC5-448B-8738-20628716DF7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01AD8D28-5CC5-448B-8738-20628716DF7D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A127E960-470C-4329-A439-8491EFAF3604}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A127E960-470C-4329-A439-8491EFAF3604}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A127E960-470C-4329-A439-8491EFAF3604}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A127E960-470C-4329-A439-8491EFAF3604}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
